@@ -49,6 +49,21 @@
 
 <br/>
 
+### Equipment
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/synology-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/synology-light.svg" />
+    <img src="./assets/synology-light.svg" alt="Synology" height="16" align="middle" />
+  </picture>
+  &nbsp;
+  <img src="https://img.shields.io/badge/NAS-DS220%2B-E5E8EC?style=flat-square&labelColor=5E6672" alt="DS220+" align="middle" />
+  <img src="https://img.shields.io/badge/HDD-4TB%20%C3%97%202-EAE7E4?style=flat-square&labelColor=6B6864" alt="4TB x 2" align="middle" />
+</p>
+
+<br/>
+
 ### GitHub Overview
 
 <div align="center">
