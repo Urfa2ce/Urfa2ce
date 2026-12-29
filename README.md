@@ -54,14 +54,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Urfa2ce&show_icons=true&hide_border=true&bg_color=23272E&title_color=E5E7EB&text_color=D1D5DB&icon_color=94A3B8&include_all_commits=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Urfa2ce&show_icons=true&hide_border=true&bg_color=F4F5F7&title_color=374151&text_color=4B5563&icon_color=7C8694&include_all_commits=true" />
-  <img alt="Urfa2ce GitHub Stats" height="150" src="https://github-readme-stats.vercel.app/api?username=Urfa2ce&show_icons=true&hide_border=true&bg_color=F4F5F7&title_color=374151&text_color=4B5563&icon_color=7C8694&include_all_commits=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Urfa2ce&theme=nord_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Urfa2ce&theme=nord_bright" />
+  <img alt="Urfa2ce GitHub Stats" height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Urfa2ce&theme=nord_bright" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Urfa2ce&layout=compact&hide_border=true&bg_color=23272E&title_color=E5E7EB&text_color=D1D5DB" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Urfa2ce&layout=compact&hide_border=true&bg_color=F4F5F7&title_color=374151&text_color=4B5563" />
-  <img alt="Urfa2ce Top Languages" height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Urfa2ce&layout=compact&hide_border=true&bg_color=F4F5F7&title_color=374151&text_color=4B5563" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Urfa2ce&theme=nord_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Urfa2ce&theme=nord_bright" />
+  <img alt="Urfa2ce Top Languages" height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Urfa2ce&theme=nord_bright" />
 </picture>
 
 </div>
