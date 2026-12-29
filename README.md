@@ -9,13 +9,13 @@
 <br/>
 
 안녕하세요, **SHIN JINSUN (シン・ジンソン)** 입니다.<br/>
-일본어 자격증(JLPT) **N2**, **CCNA**, **AWS Associate** 자격증 시험을 준비하고 있습니다.
+일본어 자격증(JLPT) **N2**를 보유하고 있으며, 현재 **CCNA**, **AWS Associate** 자격증 시험을 준비하고 있습니다.
 
 <br/>
 
-![JLPT N2](https://img.shields.io/badge/JLPT-N2-E6E9EE?style=flat-square&labelColor=5E6672)
-![CCNA](https://img.shields.io/badge/Cisco-CCNA-EAECEF?style=flat-square&labelColor=636B76)
-![AWS Associate](https://img.shields.io/badge/AWS-Associate-ECEAE7?style=flat-square&labelColor=6B6864)
+![JLPT N2 Certified](https://img.shields.io/badge/JLPT%20N2-Certified-E4E9E5?style=flat-square&labelColor=5A6460)
+![CCNA Preparing](https://img.shields.io/badge/CCNA-Preparing-E6E9EE?style=flat-square&labelColor=636B76)
+![AWS Associate Preparing](https://img.shields.io/badge/AWS%20Associate-Preparing-ECEAE7?style=flat-square&labelColor=6B6864)
 
 </div>
 
